@@ -8,7 +8,8 @@ Relational MySQL analytics project covering patients, doctors, appointments, tre
 - Appointment outcomes: Completed (23.0%), No-show (26.0%), Cancelled (25.5%), Scheduled (25.5%)
 
 ## Schema & Relationships
-![EER Diagram](schema/eer_diagram.png)
+
+<img width="957" height="722" alt="image" src="https://github.com/user-attachments/assets/59c8d90a-ed77-484a-b986-3a28efe0643c" />
 
 ## SQL Implementation (`sql/business_queries.sql`)
 14 business queries covering:
@@ -18,6 +19,6 @@ Relational MySQL analytics project covering patients, doctors, appointments, tre
 - Parameterized stored procedure (`sp_branch_specialization_billing_audit`)
 
 ## How to Run
-1. Create the database and tables using `schema/ddl_schema.sql`.
+1. Create the database and tables using `mysqldatabase`.
 2. Import the five CSV files from `data/` in parent-to-child order.
-3. Execute `sql/business_queries.sql` in MySQL Workbench or CLI.
+3. Execute `queries` in MySQL Workbench or CLI.
